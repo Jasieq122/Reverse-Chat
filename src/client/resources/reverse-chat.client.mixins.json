@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "jasiek.reversechat.mixin.client",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"RCMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
